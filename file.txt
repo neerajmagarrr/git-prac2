@@ -1,5 +1,10 @@
 First commit
 Second commit
 Third commit
+<<<<<<< HEAD
 Fourth commit
 Fifth commit
+=======
+Bug fix 1
+Bug fix 2
+>>>>>>> bug_fix
